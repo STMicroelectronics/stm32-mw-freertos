@@ -1,10 +1,10 @@
 {
     "bomFormat": "CycloneDX",
     "specVersion": "1.5",
-    "serialNumber": "urn:uuid:a26de30a-2266-4e6d-b7f1-8986fb4c2f33",
+    "serialNumber": "urn:uuid:ba9d275b-c72f-4c3a-b4bd-49736f576ca2",
     "version": 1,
     "metadata": {
-        "timestamp": "2026-09-04T14:26:50Z",
+        "timestamp": "2026-10-29T13:58:17Z",
         "tools": [
             {
                 "vendor": "Black Duck",
@@ -24,9 +24,9 @@
         ],
         "component": {
             "type": "application",
-            "bom-ref": "41f8c8fa-ddc9-4748-ae6d-4dce025d7b82",
+            "bom-ref": "58cbace3-f487-4863-9f54-89eca9deaede",
             "name": "FreeRTOS",
-            "version": "2.2.0",
+            "version": "2.2.1",
             "licenses": [
                 {
                     "license": {
@@ -44,7 +44,7 @@
                 },
                 {
                     "name": "BlackDuck-ComponentVersion",
-                    "value": "41f8c8fa-ddc9-4748-ae6d-4dce025d7b82"
+                    "value": "58cbace3-f487-4863-9f54-89eca9deaede"
                 }
             ]
         },
@@ -55,7 +55,7 @@
     "components": [
         {
             "type": "library",
-            "bom-ref": "41f8c8fa-ddc9-4748-ae6d-4dce025d7b82---a4e1daf9-c90b-4b99-901f-14cf343f29ff",
+            "bom-ref": "58cbace3-f487-4863-9f54-89eca9deaede---a4e1daf9-c90b-4b99-901f-14cf343f29ff",
             "name": "FreeRTOS Real Time Kernel",
             "version": "V11.3.1",
             "licenses": [
@@ -82,7 +82,7 @@
         },
         {
             "type": "library",
-            "bom-ref": "41f8c8fa-ddc9-4748-ae6d-4dce025d7b82---8ffaa445-79b6-486a-9868-c9ea27a044c6",
+            "bom-ref": "58cbace3-f487-4863-9f54-89eca9deaede---8ffaa445-79b6-486a-9868-c9ea27a044c6",
             "name": "FreeRTOS Real Time Kernel",
             "version": "V11.3.1",
             "licenses": [
@@ -113,10 +113,10 @@
         },
         {
             "type": "library",
-            "bom-ref": "41f8c8fa-ddc9-4748-ae6d-4dce025d7b82---d751f0b9-ad39-4228-a4ba-49cc0d1c7c48",
+            "bom-ref": "58cbace3-f487-4863-9f54-89eca9deaede---ef050c85-64e0-4c08-a383-d2e9b1641544",
             "author": "STMicroelectronics",
             "name": "FreeRTOS Real Time Kernel_STM32",
-            "version": "v11.3.1 / ST modified 20260921",
+            "version": "v11.3.1 / ST modified 20261123",
             "licenses": [
                 {
                     "license": {
@@ -134,17 +134,17 @@
                 },
                 {
                     "name": "BlackDuck-ComponentVersion",
-                    "value": "d751f0b9-ad39-4228-a4ba-49cc0d1c7c48"
+                    "value": "ef050c85-64e0-4c08-a383-d2e9b1641544"
                 }
             ]
         }
     ],
     "dependencies": [
         {
-            "ref": "41f8c8fa-ddc9-4748-ae6d-4dce025d7b82",
+            "ref": "58cbace3-f487-4863-9f54-89eca9deaede",
             "dependsOn": [
-                "41f8c8fa-ddc9-4748-ae6d-4dce025d7b82---a4e1daf9-c90b-4b99-901f-14cf343f29ff",
-                "41f8c8fa-ddc9-4748-ae6d-4dce025d7b82---d751f0b9-ad39-4228-a4ba-49cc0d1c7c48"
+                "58cbace3-f487-4863-9f54-89eca9deaede---a4e1daf9-c90b-4b99-901f-14cf343f29ff",
+                "58cbace3-f487-4863-9f54-89eca9deaede---ef050c85-64e0-4c08-a383-d2e9b1641544"
             ]
         }
     ]

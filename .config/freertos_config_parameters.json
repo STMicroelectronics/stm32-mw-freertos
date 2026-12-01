@@ -2049,6 +2049,87 @@
                 }
               }
             },
+            "System": {
+              "title": "NVIC",
+              "type": "object",
+              "properties": {
+                "irq_config1": {
+                  "title": "SVC priority",
+                  "type": "object",
+                  "objectType": "need.interrupt.lines",
+                  "owner": "$get('hwPlatform.device').cores[0].coreType",
+                  "needs": [
+                    {
+                      "selector": "system:SVC"
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": "disable",
+                      "condition": "true",
+                      "message": "SVC priority is automatically configured by the FreeRTOS kernel and cannot be modified."
+                    },
+                    {
+                      "type": "set",
+                      "condition": "true",
+                      "computed": {
+                        "description": "\"Managed by \" + $get('hwPlatform.device').cores[0].coreType + \".\""
+                      }
+                    }
+                  ]
+                },
+                "irq_config2": {
+                  "title": "PendSV priority",
+                  "type": "object",
+                  "objectType": "need.interrupt.lines",
+                  "owner": "$get('hwPlatform.device').cores[0].coreType",
+                  "needs": [
+                    {
+                      "selector": "system:PendSV"
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": "disable",
+                      "condition": "true",
+                      "message": "PendSV priority is automatically configured by the FreeRTOS kernel and cannot be modified."
+                    },
+                    {
+                      "type": "set",
+                      "condition": "true",
+                      "computed": {
+                        "description": "\"Managed by \" + $get('hwPlatform.device').cores[0].coreType + \".\""
+                      }
+                    }
+                  ]
+                },
+                "irq_config3": {
+                  "title": "Systick priority",
+                  "type": "object",
+                  "objectType": "need.interrupt.lines",
+                  "owner": "$get('hwPlatform.device').cores[0].coreType",
+                  "needs": [
+                    {
+                      "selector": "system:SysTick"
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": "disable",
+                      "condition": "true",
+                      "message": "SysTick priority is automatically configured by the FreeRTOS kernel and cannot be modified."
+                    },
+                    {
+                      "type": "set",
+                      "condition": "true",
+                      "computed": {
+                        "description": "\"Managed by \" + $get('hwPlatform.device').cores[0].coreType + \".\""
+                      }
+                    }
+                  ]
+                }
+              }
+            },
             "low_power": {
               "title": "Low power",
               "type": "object",
